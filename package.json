@@ -9,6 +9,6 @@
   "author": "Adam Wasserman",
   "license": "ISC",
   "dependencies": {
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   }
 }
